@@ -2,7 +2,7 @@
 
 A collection of general-purpose C# extension methods (string, numeric, date/time,
 bool, enum, object, IEnumerable) for things the author was "tired of duplicating"
-across projects. Multi-targets net6.0–net9.0, zero runtime dependencies. Published
+across projects. Multi-targets net6.0–net11.0, zero runtime dependencies. Published
 to NuGet as `Wrak.Extensions`.
 
 ## Build & test
