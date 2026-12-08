@@ -4,16 +4,21 @@
     <TargetFrameworks>net6.0;net7.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Title>A collection of simple extension methods that I'm tired of duplicating!</Title>
-    <Version>1.9.0</Version>
+    <Title>Small, dependency-free C# extension methods for the formatting and null-handling chores you keep rewriting.</Title>
+    <Version>1.9.1</Version>
     <PackageId>Wrak.Extensions</PackageId>
     <Authors>William Rakocy</Authors>
     <Product>Wrak.Extensions</Product>
-    <Description>A collection of simple extension methods that I'm tired of duplicating!</Description>
+    <Description>Small, dependency-free C# extension methods for the formatting and null-handling chores you keep rewriting. Format dates, times, TimeSpans, currency (USD) and thousands-separated numbers; turn bools into Yes/No; read enum [Display] names and groups; truncate strings; parse nullable DateTime; join sequences into comma-delimited strings. Nullable overloads return a "--" placeholder instead of throwing. Supports .NET 6 through .NET 11.</Description>
     <PackageProjectUrl>https://github.com/wrakocy/Extensions</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/wrakocy/Extensions</RepositoryUrl>
-    <PackageTags>netcore;c#;extensions;extension methods;</PackageTags>
+    <PackageTags>csharp;dotnet;extensions;extension-methods;string;datetime;timespan;enum;formatting;currency;utilities</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
 </Project>
