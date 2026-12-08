@@ -11,7 +11,7 @@ A collection of simple extension methods that I'm tired of duplicating!
 1. Install NuGet package
 
 ```
-PM> Install-Package Wrak.Extensions
+dotnet add package Wrak.Extensions
 ```
 
 2. Add the following using statement:
