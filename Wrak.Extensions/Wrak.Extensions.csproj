@@ -5,11 +5,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Title>Small, dependency-free C# extension methods for the formatting and null-handling chores you keep rewriting.</Title>
-    <Version>1.9.1</Version>
+    <Version>1.9.2</Version>
     <PackageId>Wrak.Extensions</PackageId>
     <Authors>William Rakocy</Authors>
     <Product>Wrak.Extensions</Product>
-    <Description>Small, dependency-free C# extension methods for the formatting and null-handling chores you keep rewriting. Format dates, times, TimeSpans, currency (USD) and thousands-separated numbers; turn bools into Yes/No; read enum [Display] names and groups; truncate strings; parse nullable DateTime; join sequences into comma-delimited strings. Nullable overloads return a "--" placeholder instead of throwing. Supports .NET 6 through .NET 11.</Description>
+    <Description>Small, dependency-free C# extension methods for the formatting and null-handling chores you keep rewriting.</Description>
     <PackageProjectUrl>https://github.com/wrakocy/Extensions</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/wrakocy/Extensions</RepositoryUrl>
